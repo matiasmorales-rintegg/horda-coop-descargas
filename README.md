@@ -1,5 +1,5 @@
 # horda-coop-descargas
-Descargas de Horda Coop (BETA) - Gamers Family Studio. Instaladores para Windows y macOS.
+Descargas de Horda Coop (BETA) - Gamers Family Studios. Instaladores para Windows y macOS.
 
 ## Tráiler
 
