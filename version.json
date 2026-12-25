@@ -1,8 +1,8 @@
 {
-  "version": "0.5.8.2",
-  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.2-beta/HordaCoop-BETA-0.5.8.2-Instalador.exe",
-  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.2-beta/HordaCoop-BETA-0.5.8.2-macOS.zip",
-  "notas": "Vega, Alex y Liz como invitados, men\u00fa m\u00e1s directo y combate m\u00e1s parejo.",
-  "sha256_windows": "1960b619b5ef6a21c4d3e12d4d94e600fb9adb294fce28817a6e40842124419a",
-  "sha256_mac": "a189a04cccc3da9d904cc708c780c6d554b6d8608664d70795e7e65df402ad5a"
+  "version": "0.5.8.3",
+  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.3-beta/HordaCoop-BETA-0.5.8.3-Instalador.exe",
+  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.3-beta/HordaCoop-BETA-0.5.8.3-macOS.zip",
+  "notas": "Pantalla completa, todo el juego con mando, salas privadas con clave y muros que ya no se atraviesan.",
+  "sha256_windows": "927112a2503b96d3e021a7c1f0f1790eb3925ebc46772a3f096165d6ac7c4ab3",
+  "sha256_mac": "194eedfb204e309d9afc7588d768cc1fe18cc6a7110403677e85a3c372005f4d"
 }
