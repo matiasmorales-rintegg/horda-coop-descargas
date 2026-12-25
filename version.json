@@ -1,0 +1,8 @@
+{
+  "version": "0.5.8",
+  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8-beta/HordaCoop-BETA-0.5.8-Instalador.exe",
+  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8-beta/HordaCoop-BETA-0.5.8-macOS.zip",
+  "notas": "Pantalla dividida con mandos, dinamita, cepos y un zombi nuevo.",
+  "sha256_windows": "5f50902634fa5cebb1e8001e9e541eccd56e78175120132954049e7a0d28efc4",
+  "sha256_mac": "fa3f7cc6c8cb9ffbc238beb511cdc78bcb3926aabb0820db90e36ae1654ada71"
+}
