@@ -1,8 +1,8 @@
 {
-  "version": "0.5.8.4",
-  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.4-beta/HordaCoop-BETA-0.5.8.4-Instalador.exe",
-  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.4-beta/HordaCoop-BETA-0.5.8.4-macOS.zip",
-  "notas": "Lleg\u00f3 la Pichanga: f\u00fatbol 5 contra 5 en la azotea del hospital o en la cancha de barrio.",
-  "sha256_windows": "cc3ac3f1f74099be90562a91873397e4b2bc853854b8ca6f6707c3b3e8d193da",
-  "sha256_mac": "a14a482d57024c8950aa1fc887ddb4e5fcef505508c6d49a7163dfde86371f3c"
+  "version": "0.5.8.5",
+  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.5-beta/HordaCoop-BETA-0.5.8.5-Instalador.exe",
+  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.5-beta/HordaCoop-BETA-0.5.8.5-macOS.zip",
+  "notas": "La Pichanga trae rivales nuevos, faltas, penales y bandas completas para elegir.",
+  "sha256_windows": "107bb76c4089496b51d7d195f5d6c9bde3f1724efb0d71232e1a691f67e3b8ac",
+  "sha256_mac": "52e9f21aa416a644f19daf6c4c57c67af6ec2a395563cd0f5e1ba7ea2bea0056"
 }
