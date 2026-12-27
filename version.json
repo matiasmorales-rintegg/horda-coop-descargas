@@ -1,8 +1,8 @@
 {
-  "version": "0.5.8.5",
-  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.5-beta/HordaCoop-BETA-0.5.8.5-Instalador.exe",
-  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.5-beta/HordaCoop-BETA-0.5.8.5-macOS.zip",
-  "notas": "La Pichanga trae rivales nuevos, faltas, penales y bandas completas para elegir.",
-  "sha256_windows": "107bb76c4089496b51d7d195f5d6c9bde3f1724efb0d71232e1a691f67e3b8ac",
-  "sha256_mac": "52e9f21aa416a644f19daf6c4c57c67af6ec2a395563cd0f5e1ba7ea2bea0056"
+  "version": "0.5.8.6",
+  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.6-beta/HordaCoop-BETA-0.5.8.6-Instalador.exe",
+  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.6-beta/HordaCoop-BETA-0.5.8.6-macOS.zip",
+  "notas": "20 armas, una pistola en cada mano y tu propio equipo en la Pichanga.",
+  "sha256_windows": "4c798768f75086bc63637178fa919170cdfb7507796bafb28951e3e9e4200bb7",
+  "sha256_mac": "37950083494ddfa48c24f5ee3f75f75c20ec05ae441bb989734c61b1f0224c68"
 }
