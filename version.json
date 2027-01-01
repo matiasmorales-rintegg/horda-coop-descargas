@@ -1,8 +1,9 @@
 {
-  "version": "0.5.8.6",
-  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.6-beta/HordaCoop-BETA-0.5.8.6-Instalador.exe",
-  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.6-beta/HordaCoop-BETA-0.5.8.6-macOS.zip",
-  "notas": "20 armas, una pistola en cada mano y tu propio equipo en la Pichanga.",
-  "sha256_windows": "4c798768f75086bc63637178fa919170cdfb7507796bafb28951e3e9e4200bb7",
-  "sha256_mac": "37950083494ddfa48c24f5ee3f75f75c20ec05ae441bb989734c61b1f0224c68"
+  "version": "0.5.8.7",
+  "windows": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.7-beta/HordaCoop-BETA-0.5.8.7-Instalador.exe",
+  "mac": "https://github.com/matiasmorales-rintegg/horda-coop-descargas/releases/download/v0.5.8.7-beta/HordaCoop-BETA-0.5.8.7-macOS.zip",
+  "notas": "Nuevo modo P\u00f3ker para hasta 8, y una Pichanga con mejores compa\u00f1eros y rivales.",
+  "sha256_windows": "db2e8f964cf3bb6bc6027ecb1c7d980d0993ea8f5afb64d342bbf60d8f3a5f48",
+  "sha256_mac": "70b4ac4e0f93ba041ef2593df4961126ef2127d528886d47033ab9b7f4191cf8",
+  "firma": "Rw1KKqdjZG3FDAXNhG6IB3sVzPjPfY9wC8q87cqIyhwimWR9l4X3+lVbyRxxn2oSoUJ4k9av1EEqZM81Lw2C7VftX+eqLQzR3rxgmYKp4t/WxKZwZeP3flCY7xrlRnNt+IxBcWjrjDTyn3hjpH80WJ01GCqXDkfcA/3YqwqG+7eOBob4BATrOha/W0DAWkbBeOTKWjqob4968hqcB4MPy/UO6QWg1BTGkmE7qOaDt9tYxo6D6Nz6knX54z0+EEO4bE8yeAqS/W38m7LeEzh/LvIo2XgJvNlS+7Uzkd8j93w4TyPH/3bVNAIv6lPhJWbAlcBx3Y3fhjSMKEgZLcGV2TY1LJhMNtxpma2sIXInm2C9XFMVWH/CfxRSYqIhk40V0kzfdFkGf3C1qzoVJz5yYJzIsrVQnHEXrtOsRhH3DtH2QCPFyT+TnFF+WDKohlkdN5PFhr6v4bevxwXb/d2ZySWl2qniUZLjk+FhS/KRTVtITR4Xh4Y8fv6cKGSVBQqV"
 }
